@@ -1,0 +1,26 @@
+#include <stdio.h>
+
+// Function to check even or odd
+int isEven(int num) {
+    if (num % 2 == 0)
+        return 1; // Even
+    else
+        return 0; // Odd
+}
+
+int main() {
+    int number;
+
+    // Input from user
+    printf("Enter a number: ");
+    scanf("%d", &number);
+
+    // Function call and output
+    if (isEven(number)) {
+        printf("%d is even.\n", number);
+    } else {
+        printf("%d is odd.\n", number);
+    }
+
+    return 0;
+}
